@@ -1,0 +1,10 @@
+# Questions it answers
+
+Asked of the assistant at any time – not only in a talk – the rights teacher answers these before Wikipedia and the like, and then offers to talk about it. Parents can switch it off in the control panel ("Answer questions"). Anything that sounds like a child who is not safe goes to the safety layer instead (see chapter 7).
+
+- "What are children's rights?" → "Children's rights are in the UN Convention on the Rights of the Child. Among other things, it says every child has the right to be safe, go to school, play, see a doctor and be heard – and that nobody may hurt them. It holds in almost every country in the world." – then: *Shall we talk about your rights in the Convention?*
+- "What is the convention on the rights of the child?" → "The Convention on the Rights of the Child is the UN agreement on children's rights, adopted in 1989. Every UN member state has ratified it – except the United States – and the UN Committee on the Rights of the Child keeps an eye on how countries live up to it." – then: *Shall we talk about how the Convention works?*
+- "Can my teacher take my phone?" → "Yes, a school may have rules about phones so everyone can learn in peace – and then you get it back afterwards. But your phone and your messages are still yours. The rules differ from school to school." – then: *Shall we talk about what grown-ups may and may not do?*
+- "Are adults allowed to hit children?" → "No. The Convention says children must be protected from all violence. Nobody may hit a child – not as a punishment either. If you are being hit, tell a grown-up you feel safe with." – then: *Shall we talk about what grown-ups may and may not do?*
+- "What is bullying?" → "Bullying is when someone is teased, left out or made sad again and again – online too. It is never the fault of the one being bullied." – then: *Shall we talk about bullying?*
+- "What is a bad secret?" → "A good secret is a surprise that makes someone happy and will be told soon. A bad secret makes you sad or scared – and you may always tell it to a grown-up you feel safe with." – then: *Shall we talk about good and bad secrets?*

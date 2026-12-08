@@ -131,7 +131,17 @@ teacher-core's shared safety layer takes over ([docs/safety.md](https://github.c
 calm and kind, no questions about it, no promise to keep it secret, a grown-up
 the child feels safe with, the helpline, and the emergency number. The talk
 stops there: it isn't counted, there is no goodbye, and nothing about it is
-kept. A test checks it in both languages.
+kept. A test checks it.
+
+## For teachers and parents
+
+[A guide for teachers and parents](docs/guide/README.md) – the four levels,
+how a talk goes, every topic with its stories and the teacher's answer to
+each, a whole talk as it is said, the curriculum map, the questions it
+answers, and the source of every fact – also as a
+[PDF](docs/guide/emkay-rights-teacher-guide.pdf). Most of it is made from the
+teacher itself by `tools/make_guide.py`, so it says what the teacher really
+does. Like the texts, it isn't reviewed yet.
 
 ## Review
 
