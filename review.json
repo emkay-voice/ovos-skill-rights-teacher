@@ -26,7 +26,37 @@
    "by": null,
    "date": null
   },
+  "close_adults_may_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_bullying_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_convention_works_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_getting_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_if_a_child_tells_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "close_my_body_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_my_rights_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -37,6 +67,21 @@
    "date": null
   },
   "close_secrets_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_talking_with_children_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_world_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_youth_rights_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -61,7 +106,72 @@
    "by": null,
    "date": null
   },
+  "fact_dk_criminal_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_dk_ratified.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_dk_work_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_gb_criminal_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_gb_work_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_us_not_ratified.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_us_work_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "facts_none_youth_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "first.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_emergency.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_unknown.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_us.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -86,7 +196,37 @@
    "by": null,
    "date": null
   },
+  "hint_adults_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_bullying.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_convention_works.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_getting_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_if_a_child_tells.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_my_body.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_my_rights.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -101,6 +241,21 @@
    "by": null,
    "date": null
   },
+  "hint_talking_with_children.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_world.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_youth_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -111,12 +266,102 @@
    "by": null,
    "date": null
   },
+  "opt_answer_back.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_answer_back.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_calmly.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_calmly.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_details.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_details.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_avoid_it.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_avoid_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_bad.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_bad.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_brush_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_brush_off.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_confront_them.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_confront_them.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_emergency.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_emergency.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_get_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_get_help.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -141,12 +386,92 @@
    "by": null,
    "date": null
   },
+  "opt_helpline.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_helpline.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_hide_it.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_hide_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_include_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_include_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_insist.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_insist.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_join_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_join_in.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_keep_it.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_keep_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_listen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_listen.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may_not.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may_not.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -167,6 +492,16 @@
    "date": null
   },
   "opt_no_go_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_promise.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_promise.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -201,6 +536,96 @@
    "by": null,
    "date": null
   },
+  "opt_promise.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_promise.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_proper_names.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_proper_names.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_respect_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_respect_no.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_equal.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_equal.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_health.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_health.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_heard.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_heard.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_play.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_play.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_privacy.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_privacy.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_school.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_say_no.dialog": {
    "reviewed": false,
    "by": null,
@@ -217,6 +642,16 @@
    "date": null
   },
   "opt_say_nothing.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_screenshot_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_screenshot_tell.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -251,6 +686,16 @@
    "by": null,
    "date": null
   },
+  "opt_true.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_true.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "pause_safe_grownups.dialog": {
    "reviewed": false,
    "by": null,
@@ -276,12 +721,127 @@
    "by": null,
    "date": null
   },
+  "q_adopted_1989.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_always_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bedtime.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_body_words.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bullied_nobody.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bullied_own_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_child_labour.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_child_labour_halved.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_committee_12.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_conflict.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_confront.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_criminal_age_same.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_decided_without_asking.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_details.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_diary.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_every_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_fire.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_friend_scared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
+  "q_friend_wont_wake.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_group_chat.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_heard_divorce.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_hit_punishment.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_left_out_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_messages_read.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -296,7 +856,57 @@
    "by": null,
    "date": null
   },
+  "q_no_doctor.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_no_hug_goodbye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_no_time_to_play.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_not_in_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_nothing_to_do.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_out_of_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_parents_fight.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_phone_in_class.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_photo_online.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_photo_shared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -306,7 +916,27 @@
    "by": null,
    "date": null
   },
+  "q_promise_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_reports.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_same_everywhere.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_secret_from_adult.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -331,6 +961,21 @@
    "by": null,
    "date": null
   },
+  "q_under_18.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_work_anything.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_worried_friend.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "safe_grownup.dialog": {
    "reviewed": false,
    "by": null,
@@ -341,12 +986,127 @@
    "by": null,
    "date": null
   },
+  "step_why_adopted_1989.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_always_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bedtime.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_body_words.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bullied_nobody.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bullied_own_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_child_labour.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_child_labour_halved.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_committee_12.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_conflict.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_confront.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_criminal_age_same.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_decided_without_asking.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_details.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_diary.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_every_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_fire.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_friend_scared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
+  "step_why_friend_wont_wake.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_group_chat.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_heard_divorce.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_hit_punishment.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_left_out_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_messages_read.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -361,7 +1121,57 @@
    "by": null,
    "date": null
   },
+  "step_why_no_doctor.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_no_hug_goodbye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_no_time_to_play.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_not_in_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_nothing_to_do.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_out_of_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_parents_fight.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_phone_in_class.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_photo_online.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_photo_shared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -371,7 +1181,27 @@
    "by": null,
    "date": null
   },
+  "step_why_promise_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_reports.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_same_everywhere.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_secret_from_adult.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -396,7 +1226,57 @@
    "by": null,
    "date": null
   },
+  "step_why_under_18.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_work_anything.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_worried_friend.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "stories_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_adult.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_adults_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_convention_works.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_getting_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_my_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_world.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_youth_rights.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -406,7 +1286,102 @@
    "by": null,
    "date": null
   },
+  "talk_adults_may_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_adults_may_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_adults_may_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bullying_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bullying_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bullying_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_bye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bye_adult.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_getting_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_getting_help_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_getting_help_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_5.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -432,6 +1407,26 @@
    "date": null
   },
   "talk_my_body_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_4.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -476,12 +1471,137 @@
    "by": null,
    "date": null
   },
+  "talk_start_adult.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_youth_rights_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_youth_rights_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_youth_rights_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_adults_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_adults_may.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_bullying.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_bullying.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_convention_works.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_convention_works.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_getting_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_getting_help.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_if_a_child_tells.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_if_a_child_tells.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "topic_my_body.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "topic_my_body.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_rights.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -502,6 +1622,36 @@
    "date": null
   },
   "topic_secrets.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_talking_with_children.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_talking_with_children.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_world.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_world.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_youth_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_youth_rights.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -543,7 +1693,37 @@
    "by": null,
    "date": null
   },
+  "close_adults_may_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_bullying_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_convention_works_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_getting_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_if_a_child_tells_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "close_my_body_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_my_rights_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -554,6 +1734,21 @@
    "date": null
   },
   "close_secrets_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_talking_with_children_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_world_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_youth_rights_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -578,7 +1773,72 @@
    "by": null,
    "date": null
   },
+  "fact_dk_criminal_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_dk_ratified.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_dk_work_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_gb_criminal_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_gb_work_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_us_not_ratified.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "fact_us_work_age.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "facts_none_youth_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "first.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_emergency.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_unknown.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "grownups_us.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -603,7 +1863,37 @@
    "by": null,
    "date": null
   },
+  "hint_adults_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_bullying.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_convention_works.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_getting_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_if_a_child_tells.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_my_body.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_my_rights.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -618,6 +1908,21 @@
    "by": null,
    "date": null
   },
+  "hint_talking_with_children.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_world.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_youth_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -628,12 +1933,102 @@
    "by": null,
    "date": null
   },
+  "opt_answer_back.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_answer_back.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_calmly.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_calmly.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_details.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_ask_details.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_avoid_it.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_avoid_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_bad.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_bad.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_brush_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_brush_off.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_confront_them.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_confront_them.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_emergency.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_emergency.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_get_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_get_help.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -658,12 +2053,92 @@
    "by": null,
    "date": null
   },
+  "opt_helpline.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_helpline.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_hide_it.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_hide_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_include_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_include_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_insist.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_insist.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_join_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_join_in.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_keep_it.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_keep_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_listen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_listen.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may_not.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_may_not.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -684,6 +2159,16 @@
    "date": null
   },
   "opt_no_go_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_promise.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_promise.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -718,6 +2203,96 @@
    "by": null,
    "date": null
   },
+  "opt_promise.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_promise.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_proper_names.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_proper_names.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_respect_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_respect_no.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_equal.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_equal.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_health.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_health.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_heard.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_heard.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_play.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_play.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_privacy.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_privacy.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_right_school.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_say_no.dialog": {
    "reviewed": false,
    "by": null,
@@ -734,6 +2309,16 @@
    "date": null
   },
   "opt_say_nothing.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_screenshot_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_screenshot_tell.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -768,6 +2353,16 @@
    "by": null,
    "date": null
   },
+  "opt_true.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_true.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "pause_safe_grownups.dialog": {
    "reviewed": false,
    "by": null,
@@ -793,12 +2388,127 @@
    "by": null,
    "date": null
   },
+  "q_adopted_1989.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_always_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bedtime.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_body_words.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bullied_nobody.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bullied_own_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_child_labour.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_child_labour_halved.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_committee_12.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_conflict.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_confront.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_criminal_age_same.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_decided_without_asking.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_details.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_diary.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_every_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_fire.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_friend_scared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
+  "q_friend_wont_wake.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_group_chat.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_heard_divorce.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_hit_punishment.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_left_out_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_messages_read.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -813,7 +2523,57 @@
    "by": null,
    "date": null
   },
+  "q_no_doctor.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_no_hug_goodbye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_no_time_to_play.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_not_in_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_nothing_to_do.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_out_of_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_parents_fight.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_phone_in_class.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_photo_online.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_photo_shared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -823,7 +2583,27 @@
    "by": null,
    "date": null
   },
+  "q_promise_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_reports.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_same_everywhere.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_secret_from_adult.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -848,6 +2628,21 @@
    "by": null,
    "date": null
   },
+  "q_under_18.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_work_anything.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_worried_friend.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "safe_grownup.dialog": {
    "reviewed": false,
    "by": null,
@@ -858,12 +2653,127 @@
    "by": null,
    "date": null
   },
+  "step_why_adopted_1989.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_always_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bedtime.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_body_words.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bullied_nobody.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bullied_own_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_child_labour.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_child_labour_halved.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_committee_12.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_conflict.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_confront.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_criminal_age_same.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_decided_without_asking.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_details.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_diary.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_every_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_fire.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_friend_scared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
+  "step_why_friend_wont_wake.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_group_chat.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_heard_divorce.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_hit_punishment.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_left_out_country.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_messages_read.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -878,7 +2788,57 @@
    "by": null,
    "date": null
   },
+  "step_why_no_doctor.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_no_hug_goodbye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_no_time_to_play.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_not_in_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_nothing_to_do.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_out_of_school.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_parents_fight.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_phone_in_class.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_photo_online.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_photo_shared.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -888,7 +2848,27 @@
    "by": null,
    "date": null
   },
+  "step_why_promise_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_reports.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_same_everywhere.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_secret_from_adult.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -913,7 +2893,57 @@
    "by": null,
    "date": null
   },
+  "step_why_under_18.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_work_anything.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_worried_friend.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "stories_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_adult.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_adults_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_convention_works.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_getting_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_my_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_world.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro_youth_rights.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -923,7 +2953,102 @@
    "by": null,
    "date": null
   },
+  "talk_adults_may_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_adults_may_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_adults_may_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bullying_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bullying_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bullying_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_bye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bye_adult.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_convention_works_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_getting_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_getting_help_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_getting_help_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_if_a_child_tells_5.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -949,6 +3074,26 @@
    "date": null
   },
   "talk_my_body_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_rights_4.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -993,12 +3138,137 @@
    "by": null,
    "date": null
   },
+  "talk_start_adult.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_talking_with_children_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_world_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_youth_rights_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_youth_rights_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_youth_rights_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_adults_may.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_adults_may.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_bullying.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_bullying.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_convention_works.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_convention_works.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_getting_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_getting_help.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_if_a_child_tells.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_if_a_child_tells.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "topic_my_body.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "topic_my_body.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_rights.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1019,6 +3289,36 @@
    "date": null
   },
   "topic_secrets.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_talking_with_children.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_talking_with_children.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_world.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_world.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_youth_rights.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_youth_rights.voc": {
    "reviewed": false,
    "by": null,
    "date": null

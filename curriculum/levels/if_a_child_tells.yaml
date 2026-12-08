@@ -1,0 +1,4 @@
+# Level 4, for grown-ups: every situation in one level
+- id: level_4
+  grade: g10
+  params: {situations: [promise_secret, details, confront]}

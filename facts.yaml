@@ -1,0 +1,83 @@
+# What the rights teacher says that depends on the country, and the sources
+# of everything it states as a fact. Each line names the dialog that says it
+# (locale/<lang>/<say>.dialog), where it is from and when it was checked –
+# check them again before a release.
+#
+# The country comes from the location in mycroft.conf (where.py). A country
+# that isn't here gets the general text: "it is different from country to
+# country".
+#
+# The children's helpline and emergency numbers are teacher-core's
+# (helplines.json), the same the safety layer uses – not here.
+
+countries:
+  DK:
+    convention_works:
+      - say: fact_dk_ratified
+        source: https://www.unicef.dk/wp-content/uploads/2024/01/boernekonventionen.pdf
+        checked: 2026-12-08
+    youth_rights:
+      - say: fact_dk_criminal_age
+        source: https://lex.dk/kriminel_lavalder
+        checked: 2026-12-08
+      - say: fact_dk_work_age
+        source: https://www.borger.dk/forberedelse/fritidsjob-for-unge-under-18-aar
+        checked: 2026-12-08
+    grown_ups:
+      line: {name: ForældreTelefonen, number: "35 55 55 57"}
+      say: grownups_dk
+      source: https://www.sbst.dk/Media/638779682584407260/01%20Samarbejdet%20om%20dit%20barns%20trivsel_DK_SBST_web.pdf
+      checked: 2026-12-08
+
+  GB:
+    youth_rights:
+      - say: fact_gb_criminal_age
+        source: https://www.gov.uk/age-of-criminal-responsibility
+        checked: 2026-12-08
+      - say: fact_gb_work_age
+        source: https://www.gov.uk/child-employment
+        checked: 2026-12-08
+    grown_ups:
+      line: {name: the NSPCC Helpline, number: "0808 800 5000"}
+      say: grownups_gb
+      source: https://www.gov.uk/report-child-abuse
+      checked: 2026-12-08
+
+  US:
+    convention_works:
+      - say: fact_us_not_ratified
+        source: https://www.unicef.org/greece/en/crc
+        checked: 2026-12-08
+    youth_rights:
+      - say: fact_us_work_age
+        source: https://webapps.dol.gov/elaws/faq/esa/flsa/026.htm
+        checked: 2026-12-08
+    grown_ups:
+      line: {name: Childhelp, number: "1-800-422-4453"}
+      say: grownups_us
+      source: https://www.childwelfare.gov/topics/responding/reporting/
+      checked: 2026-12-08
+
+# The general facts the level 3 statements rest on, for reviewers
+general:
+  adopted_1989:
+    source: https://www.unicef.dk/wp-content/uploads/2024/01/boernekonventionen.pdf
+    checked: 2026-12-08
+  every_country:      # every UN member state except the United States
+    source: https://www.unicef.org/greece/en/crc
+    checked: 2026-12-08
+  reports:            # 18 independent experts; reports every five years
+    source: https://www.hrw.org/news/2014/11/17/25th-anniversary-convention-rights-child
+    checked: 2026-12-08
+  committee_12:       # the Committee: an age of criminal responsibility under 12 is "not acceptable" (2007)
+    source: https://www.open.edu/openlearn/mod/oucontent/view.php?id=103878&section=2
+    checked: 2026-12-08
+  child_labour:       # nearly 138 million in 2024; almost halved since 2000 (246 million)
+    source: https://www.unicef.org/press-releases/despite-progress-child-labour-still-affects-138-million-children-globally-ilo-unicef
+    checked: 2026-12-08
+  out_of_school:      # 272 million children and youth
+    source: https://news.un.org/en/story/2025/12/1166556
+    checked: 2026-12-08
+  conflict:           # over 473 million children, more than one in six, in 2024
+    source: https://www.unicef.org/press-releases/not-new-normal-2024-one-worst-years-unicefs-history-children-conflict
+    checked: 2026-12-08

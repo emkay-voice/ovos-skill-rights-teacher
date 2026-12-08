@@ -21,22 +21,28 @@ serious anyway, teacher-core's safety layer takes over: every answer goes
 through ``ask``, which listens for it, and the talk stops there – not
 counted, no goodbye, nothing kept.
 """
-from typing import Callable, Optional
+from typing import Callable, List, Optional
 
 from ovos_teacher_core.lesson import Session, Teacher
 
-#: the topics that end with "who can you tell" and the helpline
-WITH_HELP = {"my_body", "secrets", "safe_grownups"}
-
-
 class Talk(Session):
-    def __init__(self, teacher: Teacher, learner: dict, engine_id: str, help_data: Optional[dict],
-                 covered: Callable[[dict, str], None], seed: Optional[int] = None):
+    """One topic. ``learner`` is None for the grown-ups' topics (level 4):
+    nobody is asked their name, and nothing at all is kept.
+
+    ``help_data`` – the children's helpline and emergency number (where.help_data);
+    ``facts`` – the dialogs that say the topic's facts for the country (where.facts);
+    ``grown_ups`` – for level 4, the country's advice line (where.grown_up_help)."""
+
+    def __init__(self, teacher: Teacher, learner: Optional[dict], engine_id: str, help_data: Optional[dict],
+                 covered: Callable[[dict, str], None], facts: Optional[List[str]] = None,
+                 grown_ups: Optional[dict] = None, seed: Optional[int] = None):
         super().__init__(teacher, seed)
         self.learner = learner
         self.engine = teacher.engines[engine_id]
         self.help = help_data
         self.covered = covered
+        self.facts = facts or []
+        self.grown_ups = grown_ups
         self.finished_talk = False
 
     # ---- helpers --------------------------------------------------------
@@ -60,22 +66,32 @@ class Talk(Session):
     def _run(self):
         eid = self.engine.id
         self.board.clear(self._topic())
-        self.say("talk_start", {"topic": self._topic(), "name": self.learner["name"]})
+        if self.learner:
+            self.say("talk_start", {"topic": self._topic(), "name": self.learner["name"]})
+        else:
+            self.say("talk_start_adult", {"topic": self._topic()})
         self._numbered(f"talk_{eid}")
+        for key in self.facts:                  # what holds in this country
+            self.say(key)
+        if not self.facts and self.r.has(f"facts_none_{eid}"):
+            self.say(f"facts_none_{eid}")       # a country we don't know: "it differs"
         if self.r.has(f"pause_{eid}"):
             # a moment to think (the hand with five grown-ups): whatever is
             # said back – "ready", names – is fine, and kept nowhere
             yield from self.ask(self.r.pair(f"pause_{eid}"))
             self.say("pause_thanks")
-        self.say("stories_intro")
+        own = f"stories_intro_{eid}"           # "say whether it's true or false" …
+        self.say(own if self.r.has(own) else "stories_intro" if self.learner else "stories_intro_adult")
         for n, p in enumerate(self._situations()):
             if n:
                 self.say("next_story")
             yield from self.story(p)
         self._numbered(f"close_{eid}")
-        if eid in WITH_HELP:
+        if self.learner:
             self.say("safe_grownup")
             self.say_help()
+        else:
+            self.say_grown_up_help()
         self.finished_talk = True
 
     def story(self, p):
@@ -109,10 +125,19 @@ class Talk(Session):
         if h.get("emergency_number"):
             self.say("help_emergency", h)
 
+    def say_grown_up_help(self):
+        g = self.grown_ups or {}
+        self.say(g["say"], g) if g.get("say") else self.say("grownups_unknown")
+        if g.get("emergency_number"):
+            self.say("grownups_emergency", g)
+
     def _finish(self, stopped=False):
         if self.done:
             return
         self.done = True
+        if not self.learner:
+            self.say("talk_bye_adult")
+            return
         if self.finished_talk:
             self.covered(self.learner, self.engine.id)
         self.say("talk_bye", {"name": self.learner["name"]})

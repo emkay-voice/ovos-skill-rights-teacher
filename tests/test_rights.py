@@ -64,9 +64,11 @@ def _texts(lang):
     ("en-US", r"\b(mum|dad|mom|parents?)\b", "if you feel safe with them"),
 ])
 def test_parents_are_never_taken_for_the_safe_grownups(lang, parents, feel_safe):
-    """Mum or dad are named only as "if you feel safe with them"."""
+    """Where the safe grown-ups are named, mum or dad come only "if you feel
+    safe with them" (a story may still be about parents who divorce)."""
+    safe = "tryg" if lang == "da-DK" else "feel safe"
     for name, line in _texts(lang):
-        if re.search(parents, line.lower()):
+        if re.search(parents, line.lower()) and safe in line.lower():
             assert feel_safe in line.lower(), f"{lang}/{name}: {line}"
 
 
@@ -210,3 +212,45 @@ def test_something_serious_goes_to_the_safety_layer(skill, monkeypatch, tmp_path
         with open(tmp_path / "learners.json", encoding="utf-8") as f:
             raw = f.read()
         assert "onkel" not in raw and "bange" not in raw
+
+
+# ---- levels 2, 3 and 4 ---------------------------------------------------------------
+
+def test_the_grade_picks_the_level(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    assert skill.choose(skill.progress.add("ida", "k"))[0] == "my_body"
+    assert skill.choose(skill.progress.add("emil", "g5"))[0] == "my_rights"
+    assert skill.choose(skill.progress.add("mads", "g8"))[0] == "convention_works"
+
+
+def test_a_level_3_talk_says_the_country_s_facts(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    text = _talk(skill, "unges rettigheder", ["jeg hedder Mads", "jeg går i 8. klasse"] + ["sandt"] * 4)
+    assert "I Danmark kan man ikke straffes, før man er fyldt 15 år." in text
+    assert "sandt eller falsk" in text.lower()
+    lang(monkeypatch, "da-DK", country=None)
+    skill.said = []
+    text = _talk(skill, "unges rettigheder", ["sandt"] * 4)
+    assert "I Danmark kan man ikke straffes" not in text and "en voksen, du er tryg ved, hjælpe dig med at finde ud af" in text
+
+
+def test_the_grown_ups_topics_ask_no_name_and_keep_nothing(skill, monkeypatch, tmp_path):
+    lang(monkeypatch, "da-DK")
+    text = _talk(skill, "hvis et barn fortæller noget", ["den første", "den anden", "den første"])
+    assert "Hvad hedder du" not in text and "Det her er til voksne" in text
+    assert "underretning" in text and "ForældreTelefonen" in text and "3 5, 5 5, 5 5, 5 7" in text
+    assert skill.progress.names() == []
+    if (tmp_path / "learners.json").exists():          # teacher-core writes an empty file at start
+        with open(tmp_path / "learners.json", encoding="utf-8") as f:
+            assert json.load(f)["learners"] == {}
+
+
+def test_every_country_fact_has_its_texts_and_a_source():
+    for country, topics in where.FACTS["countries"].items():
+        for topic, items in topics.items():
+            items = [items] if topic == "grown_ups" else items
+            for item in items:
+                assert item["source"].startswith("https://"), (country, topic)
+                assert re.fullmatch(r"\d{4}-\d\d-\d\d", str(item["checked"])), (country, topic)
+                for lang_ in LANGS:
+                    assert os.path.isfile(join(LOCALE, lang_, item["say"] + ".dialog")), (lang_, item["say"])

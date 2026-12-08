@@ -7,11 +7,25 @@
 > work with children yet. Until they have, this teacher is for trying out
 > only, and it doesn't go in the Emkay store. See [Review](#review).
 
-Children's rights, told to children, by voice. Level 1, *my body is mine*
-(about 4–8 years): your body is yours and you may say no, also to grown-ups;
-good and bad secrets; and the grown-ups you feel safe with. Short, calm talks
-with small *what would you do?* stories, where the child chooses and the
-teacher explains – nobody is ever wrong. Made for
+Children's rights, told to children, by voice – in four levels, from the
+plan in the Emkay project:
+
+1. **"My body is mine"** (about 4–8): your body is yours and you may say no,
+   also to grown-ups; good and bad secrets; grown-ups you feel safe with.
+2. **"My rights"** (about 9–12): the most important rights in the UN
+   Convention on the Rights of the Child; what grown-ups may and may not do;
+   bullying, online too; where to get help – the helpline or the emergency number?
+3. **"Rights in society"** (about 13–17): how the Convention works; young
+   people's rights, which differ from country to country (told for the
+   assistant's own country); children's rights in the world – child labour,
+   school and war, told soberly.
+4. **For grown-ups**: how to talk with children about boundaries and safe
+   grown-ups, and what to do if a child tells you something.
+
+Short, calm talks with small *what would you do?* stories (or true-or-false
+statements on level 3), where the listener chooses and the teacher explains –
+nobody is ever wrong. The level comes from the child's grade; a topic can
+always be asked for by name. Made for
 [Emkay](https://github.com/emkay-voice/emkay), works on any
 [OpenVoiceOS](https://openvoiceos.org).
 
@@ -22,9 +36,12 @@ the shared library behind Emkay's teachers. Working name: *Rights Teacher*.
 
 ## Examples
 
-- "Teach me about my rights" – the first topic not talked about yet
-- "Teach me about my body is mine", "tell me about secrets", "let's talk about safe grown-ups"
-- "Lær mig om mine rettigheder", "fortæl mig om hemmeligheder"
+- "Teach me about my rights" – the first topic of the child's level not talked about yet
+- Level 1: "teach me about my body is mine", "tell me about secrets", "let's talk about safe grown-ups"
+- Level 2: "teach me about which rights I have", "tell me about what grown-ups may do", "teach me about bullying", "tell me about where to get help"
+- Level 3: "teach me about the Convention", "tell me about young people's rights", "teach me about children's rights in the world"
+- Level 4, for grown-ups: "how do I talk with children about boundaries?", "what do I do if a child tells me something?"
+- "Lær mig om mine rettigheder", "fortæl mig om hemmeligheder", "hvad gør jeg hvis et barn fortæller noget"
 - "Show me all the stories from the rights teacher" – every topic with one story (for grown-ups: testing and showing it)
 - "Which rights have we talked about?"
 - "It's Sofie's turn"
@@ -46,6 +63,15 @@ the shared library behind Emkay's teachers. Working name: *Rights Teacher*.
 | My body is mine | You decide about your body; you may say no, also to grown-ups; the body's proper names; private parts are private |
 | Good and bad secrets | A surprise is a good secret; a secret that makes you sad or scared, or that you must never tell, is a bad one – and may always be told |
 | Grown-ups you feel safe with | The hand with five safe grown-ups; keep telling until someone listens; it's never the child's fault |
+| Your rights in the Convention (2) | Which right a story is about: not being treated unfairly, being heard, privacy, play, school, a doctor |
+| What grown-ups may and may not do (2) | Rules that look after you are all right; hitting, reading your diary, posting your photo after a no are not |
+| Bullying (2) | Screenshots and a safe grown-up, joining in for the one left out, never your fault |
+| Where to get help (2) | The children's helpline for what's hard, the emergency number for danger now – with the country's numbers |
+| How the Convention works (3) | 1989, every UN member but the USA, the Committee and its reports |
+| Young people's rights (3) | Rules that differ by country – said for the assistant's country (Denmark, the UK, the USA so far) |
+| Children's rights in the world (3) | Child labour (almost halved since 2000), school, war – soberly, and that it makes a difference |
+| Talking with children (4) | Small calm talks, proper words, respecting a child's no |
+| If a child tells you (4) | Stay calm, listen, believe, don't promise secrecy, don't confront, get help – the country's advice line and duty to report |
 
 ## Three rules
 
@@ -55,6 +81,8 @@ the shared library behind Emkay's teachers. Working name: *Rights Teacher*.
   someone in your family, or your mum or dad if you feel safe with them"
   ("en lærer, en pædagog, en i familien …"). A test checks that mum and dad are never
   named without "if you feel safe with them".
+- **Level 4 is for grown-ups and keeps nothing at all** – nobody is asked
+  their name.
 - **Only which topics were talked about is kept** – never an answer, a choice
   or how many were "right". That is all a parent sees, in the control panel
   and the staff room. A talk stopped half way isn't counted. teacher-core's
@@ -66,6 +94,14 @@ the shared library behind Emkay's teachers. Working name: *Rights Teacher*.
   that isn't there – or OpenVoiceOS' default location, Lawrence in Kansas,
   which nobody chose – gets no helpline: a grown-up the child feels safe with,
   and the emergency number 112.
+
+## Facts and sources
+
+Everything the teacher states as a fact – the Convention, the numbers about
+the world, the country rules on level 3, the grown-ups' advice lines on level
+4 – is in [facts.yaml](facts.yaml) with its source and the date it was
+checked. A test checks every country fact has its text in every language and
+a source.
 
 ## When a child tells something serious
 

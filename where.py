@@ -12,9 +12,33 @@ location counts as unknown here: no helpline, a grown-up the child feels safe
 with, and the emergency number teacher-core uses when it doesn't know the
 country.
 """
-from typing import Optional
+from os.path import dirname, join
+from typing import List, Optional
 
+import yaml
 from ovos_teacher_core.safety import country_of, line_for
+
+with open(join(dirname(__file__), "facts.yaml"), encoding="utf-8") as _f:
+    FACTS = yaml.safe_load(_f)
+
+
+def facts(country_code: Optional[str], topic: str) -> List[str]:
+    """The dialogs that say a topic's facts for a country ([] when the table
+    doesn't know the country, or the topic has none there)."""
+    entry = FACTS["countries"].get((country_code or "").upper()) or {}
+    return [f["say"] for f in entry.get(topic) or []]
+
+
+def grown_up_help(country_code: Optional[str]) -> dict:
+    """For grown-ups: the advice line and what to do in the country, and the
+    emergency number. {"emergency_number": …} only, for a country the table
+    doesn't know."""
+    _, emergency = line_for(country_code, "hurt")
+    data = {"emergency_number": emergency}
+    entry = (FACTS["countries"].get((country_code or "").upper()) or {}).get("grown_ups")
+    if entry:
+        data.update(say=entry["say"], advice_line=entry["line"]["name"], advice_number=entry["line"]["number"])
+    return data
 
 
 def is_ovos_default(location: Optional[dict]) -> bool:

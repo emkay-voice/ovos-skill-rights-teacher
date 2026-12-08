@@ -1,4 +1,4 @@
-# Level 1, grown-ups you feel safe with (about 4–8 years)
+# Level 1, "my body is mine" (about 4–8 years): every situation in one level
 - id: level_1
   grade: p4
   params: {situations: [not_listening, friend_scared, my_fault]}

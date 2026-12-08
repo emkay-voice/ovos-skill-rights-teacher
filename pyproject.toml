@@ -46,4 +46,4 @@ ovos_skill_rights_teacher = ""
 "ovos_skill_rights_teacher.engines" = "engines"
 
 [tool.setuptools.package-data]
-ovos_skill_rights_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "*.json", "*.png", "*.svg"]
+ovos_skill_rights_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "facts.yaml", "*.json", "*.png", "*.svg"]

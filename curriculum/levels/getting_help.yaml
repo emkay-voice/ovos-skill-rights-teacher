@@ -1,0 +1,4 @@
+# Level 2, "my rights" (about 9–12 years): every situation in one level
+- id: level_2
+  grade: g4
+  params: {situations: [parents_fight, friend_wont_wake, fire, bullied_nobody, worried_friend]}

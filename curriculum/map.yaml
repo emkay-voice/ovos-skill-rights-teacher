@@ -1,11 +1,28 @@
-# Level 1 of the rights teacher ("my body is mine"), for about 4–8 years.
-# Our own reading of what body-safety teaching for small children covers –
-# not a country's curriculum. The goals are talked about, never tested:
-# the teacher keeps only which topics have been talked about.
+# The rights teacher's levels on the shared grade ladder: level 1 (about 4–8)
+# at p4, level 2 (9–12) at g4, level 3 (13–17) at g8. Level 4 is for grown-ups
+# and isn't on the ladder. Our own reading of what children's-rights teaching
+# covers – not a country's curriculum. The goals are talked about, never
+# tested: the teacher keeps only which topics have been talked about.
 p4:
-  - goal: my_body_is_mine
+  - goal: my_body
     practise: [my_body/level_1]
-  - goal: good_and_bad_secrets
+  - goal: secrets
     practise: [secrets/level_1]
   - goal: safe_grownups
     practise: [safe_grownups/level_1]
+g4:
+  - goal: my_rights
+    practise: [my_rights/level_2]
+  - goal: adults_may
+    practise: [adults_may/level_2]
+  - goal: bullying
+    practise: [bullying/level_2]
+  - goal: getting_help
+    practise: [getting_help/level_2]
+g8:
+  - goal: convention_works
+    practise: [convention_works/level_3]
+  - goal: youth_rights
+    practise: [youth_rights/level_3]
+  - goal: world
+    practise: [world/level_3]

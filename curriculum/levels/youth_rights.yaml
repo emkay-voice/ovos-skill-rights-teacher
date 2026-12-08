@@ -1,0 +1,4 @@
+# Level 3, "rights in society" (about 13–17 years): every situation in one level
+- id: level_3
+  grade: g8
+  params: {situations: [criminal_age_same, committee_12, heard_divorce, work_anything]}

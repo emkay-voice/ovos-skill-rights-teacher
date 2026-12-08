@@ -38,7 +38,7 @@ from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
 from . import where
-from .engines import TOPICS, all_engines
+from .engines import ADULT_TOPICS, CHILD_TOPICS, LEVEL, all_engines, level_for
 from .talk import Talk
 
 FIRST, SECOND = "first", "second"
@@ -102,12 +102,12 @@ class RightsTeacherSkill(TeacherSkill):
         if field in ("first", "second", "answer") and isinstance(value, str):
             words = self._words(lang)
             return words.line("opt_" + value) if words.has("opt_" + value) else None
-        if field in ("helpline_number", "emergency_number"):
+        if field in ("helpline_number", "emergency_number", "advice_number"):
             return said_number(str(value))
         return None
 
     def write_value(self, value, field, lang):
-        if field in ("helpline_number", "emergency_number"):
+        if field in ("helpline_number", "emergency_number", "advice_number"):
             return str(value)           # written as the helpline writes it: 116 111
         return None
 
@@ -153,23 +153,32 @@ class RightsTeacherSkill(TeacherSkill):
         return (learner or {}).get("teachers", {}).get(self.teacher_id, {})
 
     def choose(self, learner: dict):
-        """No topic asked for: the first one not talked about yet, else the first."""
+        """No topic asked for: the first topic of the learner's level not talked
+        about yet, else the first of the level."""
         done = self._covered(learner)
-        left = [t for t in TOPICS if t not in done]
-        return (left or TOPICS)[0], None, "lesson"
+        mine = [t for t in CHILD_TOPICS if LEVEL[t] == level_for(learner.get("grade"))]
+        left = [t for t in mine if t not in done]
+        return (left or mine)[0], None, "lesson"
 
     def _talk(self, message):
-        learner = self._learner()
-        if not learner:
-            return
         topic = message.data.get("topic") or ""
         eid = self.topic_in(topic) if topic else None
         eid = eid or self.topic_in(message.data.get("utterance", ""))
         if topic and not eid:
             self._say("topic_unknown", {"topics": self._topics()})
             return
+        country = self.country()
+        if eid in ADULT_TOPICS:
+            # for grown-ups: nobody is asked their name, nothing is kept
+            self.run(Talk(self._teacher(), None, eid, None, self.covered,
+                          facts=where.facts(country, eid), grown_ups=where.grown_up_help(country)))
+            return
+        learner = self._learner()
+        if not learner:
+            return
         eid = eid or self.choose(learner)[0]
-        self.run(Talk(self._teacher(), learner, eid, where.help_data(self.country()), self.covered))
+        self.run(Talk(self._teacher(), learner, eid, where.help_data(country), self.covered,
+                      facts=where.facts(country, eid)))
 
     def handle_lesson(self, message):
         self._talk(message)
@@ -182,7 +191,7 @@ class RightsTeacherSkill(TeacherSkill):
         r = self._teacher().renderer
         done = self._covered(learner)
         topics = [{"title": r.line(f"topic_{t}"), "step": 1, "steps": 1, "full": True,
-                   "last_seen": done[t].get("covered_at")} for t in TOPICS if t in done]
+                   "last_seen": done[t].get("covered_at")} for t in CHILD_TOPICS if t in done]
         return {"teacher": self.teacher_id, "title": r.line("subject"), "made": int(time.time()),
                 "grade": learner.get("grade"), "topics": topics}
 
@@ -192,7 +201,7 @@ class RightsTeacherSkill(TeacherSkill):
             self._say("progress_nobody")
             return
         r = self._teacher().renderer
-        done = [r.line(f"topic_{t}") for t in TOPICS if t in self._covered(learner)]
+        done = [r.line(f"topic_{t}") for t in CHILD_TOPICS if t in self._covered(learner)]
         if not done:
             self._say("progress_none", {"name": learner["name"]})
             return
@@ -203,7 +212,7 @@ class RightsTeacherSkill(TeacherSkill):
         rows = []
         for name in self.progress.names():
             ln = self.progress.learner(name)
-            done = [r.line(f"topic_{t}") for t in TOPICS if t in self._covered(ln)]
+            done = [r.line(f"topic_{t}") for t in CHILD_TOPICS if t in self._covered(ln)]
             rows.append({"name": ln["name"], "grade": r.line(f'grade_{ln["grade"]}'),
                          "topics": ", ".join(done), "totals": ""})
         self.bus.emit(message.response({"items": rows}))
