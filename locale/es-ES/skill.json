@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Profesor de derechos de la infancia",
+ "description": "Los derechos de la infancia, contados para niños y niñas, en cuatro niveles – desde «Mi cuerpo es mío» hasta la Convención sobre los Derechos del Niño y la infancia en el mundo, y un nivel para personas adultas. Los textos todavía no los han revisado profesionales.",
+ "examples": [
+  "Háblame de mis derechos",
+  "Háblame de los secretos",
+  "Háblame del acoso",
+  "Háblame de la Convención sobre los Derechos del Niño",
+  "Qué hago si un niño me cuenta algo"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professeur des droits de l'enfant",
+ "description": "Les droits de l'enfant, racontés aux enfants, en quatre niveaux – de « Mon corps m'appartient » à la Convention relative aux droits de l'enfant et aux enfants dans le monde, et un niveau pour les adultes. Les textes n'ont pas encore été relus par des professionnels.",
+ "examples": [
+  "Parle-moi de mes droits",
+  "Parle-moi des secrets",
+  "Parle-moi du harcèlement",
+  "Parle-moi de la Convention des droits de l'enfant",
+  "Que faire si un enfant me confie quelque chose"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

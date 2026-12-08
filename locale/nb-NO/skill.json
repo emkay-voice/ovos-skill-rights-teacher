@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Barnerettighetslæreren",
+ "description": "Barns rettigheter, fortalt for barn, i fire nivåer – fra «Kroppen min er min» til barnekonvensjonen og barn i verden, og et nivå for voksne. Tekstene er ennå ikke gjennomgått av fagfolk.",
+ "examples": [
+  "Fortell meg om rettighetene mine",
+  "Fortell meg om hemmeligheter",
+  "Fortell meg om mobbing",
+  "Fortell meg om barnekonvensjonen",
+  "Hva gjør jeg hvis et barn forteller meg noe"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

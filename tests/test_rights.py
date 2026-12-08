@@ -16,7 +16,7 @@ from ovos_skill_rights_teacher.engines import SITUATIONS, all_engines
 ROOT = dirname(dirname(__file__))
 LOCALE = join(ROOT, "locale")
 CURRICULUM = join(ROOT, "curriculum")
-LANGS = ["da-DK", "en-US"]
+LANGS = sorted(os.listdir(LOCALE))   # all 14 – Danish and English by hand, the rest from tools/translations/
 
 
 # ---- the engines and texts -----------------------------------------------------
@@ -59,17 +59,41 @@ def _texts(lang):
                     yield name, line.strip()
 
 
-@pytest.mark.parametrize("lang,parents,feel_safe", [
-    ("da-DK", r"\b(mor|far|forældre)\b", "hvis du er tryg ved dem"),
-    ("en-US", r"\b(mum|dad|mom|parents?)\b", "if you feel safe with them"),
-])
-def test_parents_are_never_taken_for_the_safe_grownups(lang, parents, feel_safe):
+# Per language: words for mum, dad or parents, the word in "feel safe", and the
+# "if you feel safe with them" that has to follow them.
+PARENTS = {
+    "da-DK": (r"\b(mor|far|forældre)\b", "tryg", "hvis du er tryg ved dem"),
+    "en-US": (r"\b(mum|dad|mom|parents?)\b", "feel safe", "if you feel safe with them"),
+    "ca-ES": (r"\b(mare|pare|pares)\b", "segur", "si et sents segur amb ells"),
+    "de-DE": (r"\b(mama|papa|eltern)\b", "sicher fühlst", "wenn du dich bei ihnen sicher fühlst"),
+    "es-ES": (r"\b(mamá|papá|padres)\b", "seguro", "si te sientes seguro con ellos"),
+    "eu-ES": (r"\b(ama|aita|guraso)", "seguru", "haiekin seguru sentitzen bazara"),
+    "fr-FR": (r"\b(maman|papa|parents)\b", "en sécurité", "si tu te sens en sécurité avec eux"),
+    "gl-ES": (r"\b(nai|pai|pais)\b", "seguro", "se te sentes seguro con eles"),
+    "it-IT": (r"\b(mamma|papà|genitori)\b", "al sicuro", "se con loro ti senti al sicuro"),
+    "nb-NO": (r"\b(mamma|pappa|foreldre)\b", "trygg", "hvis du er trygg på dem"),
+    "nl-NL": (r"\b(mama|papa|ouders)\b", "veilig", "als je je bij hen veilig voelt"),
+    "pt-BR": (r"\b(mãe|pai|pais)\b", "seguro", "se você se sente seguro com eles"),
+    "pt-PT": (r"\b(mãe|pai|pais)\b", "seguro", "se te sentires seguro com eles"),
+    "sv-SE": (r"\b(mamma|pappa|föräldrar)\b", "trygg", "om du känner dig trygg med dem"),
+}
+
+
+def test_every_language_has_the_parents_rule():
+    assert set(PARENTS) == set(LANGS)
+
+
+@pytest.mark.parametrize("lang", sorted(PARENTS))
+def test_parents_are_never_taken_for_the_safe_grownups(lang):
     """Where the safe grown-ups are named, mum or dad come only "if you feel
     safe with them" (a story may still be about parents who divorce)."""
-    safe = "tryg" if lang == "da-DK" else "feel safe"
+    parents, safe, feel_safe = PARENTS[lang]
+    named = 0
     for name, line in _texts(lang):
         if re.search(parents, line.lower()) and safe in line.lower():
             assert feel_safe in line.lower(), f"{lang}/{name}: {line}"
+            named += 1
+    assert named >= 2, f"{lang}: the safe grown-ups are never named with mum or dad"
 
 
 def test_every_text_is_marked_in_review_json():
@@ -179,6 +203,20 @@ def test_no_is_a_choice_in_a_story(skill, monkeypatch):
     assert skill.parse_answer("en anden voksen", f, "da-DK") == "tell_together"   # "anden" is not "the second"
     lang(monkeypatch, "en-US")
     assert skill.parse_answer("a bad secret", s, "en-US") == "bad"
+
+
+@pytest.mark.parametrize("lang_", LANGS)
+def test_every_choice_said_back_is_heard_in_every_language(skill, monkeypatch, lang_):
+    """Saying a choice the way the teacher says it must pick that choice."""
+    lang(monkeypatch, lang_)
+    for eid, situations in SITUATIONS.items():
+        for sid in situations:
+            p = skill.engines[eid].problem(sid)
+            for c in p.choices:
+                with open(join(LOCALE, lang_, f"opt_{c}.dialog"), encoding="utf-8") as f:
+                    said = f.readline().strip().lower()
+                said = said.replace("»", "").replace("«", "")
+                assert skill.parse_answer(said, p, lang_) == c, (lang_, eid, sid, said)
 
 
 def test_without_a_known_country_no_helpline_is_named(skill, monkeypatch):

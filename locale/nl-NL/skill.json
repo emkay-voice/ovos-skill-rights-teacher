@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Kinderrechtenleraar",
+ "description": "Kinderrechten, verteld voor kinderen, in vier niveaus – van 'Mijn lijf is van mij' tot het Kinderrechtenverdrag en kinderen in de wereld, en een niveau voor volwassenen. De teksten zijn nog niet nagekeken door vakmensen.",
+ "examples": [
+  "Vertel me over mijn rechten",
+  "Vertel me over geheimen",
+  "Vertel me over pesten",
+  "Vertel me over het Kinderrechtenverdrag",
+  "Wat doe ik als een kind me iets vertelt"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

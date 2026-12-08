@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Insegnante dei diritti dell'infanzia",
+ "description": "I diritti dell'infanzia, raccontati ai bambini, in quattro livelli – da «Il mio corpo è mio» alla Convenzione sui diritti dell'infanzia e ai bambini nel mondo, e un livello per gli adulti. I testi non sono ancora stati rivisti da professionisti.",
+ "examples": [
+  "Parlami dei miei diritti",
+  "Parlami dei segreti",
+  "Parlami del bullismo",
+  "Parlami della Convenzione sui diritti dell'infanzia",
+  "Cosa faccio se un bambino mi racconta qualcosa"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

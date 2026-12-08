@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor dos direitos da criança",
+ "description": "Os direitos da criança, contados às crianças, em quatro níveis – desde «O meu corpo é meu» até à Convenção sobre os Direitos da Criança e às crianças no mundo, e um nível para adultos. Os textos ainda não foram revistos por profissionais.",
+ "examples": [
+  "Fala-me dos meus direitos",
+  "Fala-me de segredos",
+  "Fala-me de bullying",
+  "Fala-me da Convenção sobre os Direitos da Criança",
+  "O que faço se uma criança me contar alguma coisa"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

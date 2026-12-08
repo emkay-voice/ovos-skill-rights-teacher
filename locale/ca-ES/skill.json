@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor dels drets de la infància",
+ "description": "Els drets de la infància, explicats als infants, en quatre nivells – des de «El meu cos és meu» fins a la Convenció sobre els Drets de l'Infant i els infants del món, i un nivell per a adults. Els textos encara no els han revisat professionals.",
+ "examples": [
+  "Parla'm dels meus drets",
+  "Parla'm dels secrets",
+  "Parla'm de l'assetjament",
+  "Parla'm de la Convenció sobre els Drets de l'Infant",
+  "Què faig si un infant m'explica alguna cosa"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

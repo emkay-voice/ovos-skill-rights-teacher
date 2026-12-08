@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Kinderrechte-Lehrer",
+ "description": "Kinderrechte, für Kinder erzählt, in vier Stufen – von »Mein Körper gehört mir« bis zur Kinderrechtskonvention und Kindern in der Welt, und eine Stufe für Erwachsene. Die Texte sind noch nicht von Fachleuten geprüft.",
+ "examples": [
+  "Erzähl mir von meinen Rechten",
+  "Erzähl mir von Geheimnissen",
+  "Erzähl mir von Mobbing",
+  "Erzähl mir von der Kinderrechtskonvention",
+  "Was mache ich, wenn ein Kind mir etwas erzählt"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

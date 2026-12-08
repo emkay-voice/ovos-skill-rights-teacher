@@ -27,7 +27,7 @@ store before they have been.
 """
 import re
 import time
-from os.path import dirname, join
+from os.path import dirname, isfile, join
 
 from ovos_teacher_core import report
 from ovos_teacher_core.engine import CHOICE
@@ -121,12 +121,23 @@ class RightsTeacherSkill(TeacherSkill):
         t.reader = RightsReader(lang, self.parse_answer, [join(self.res_dir, "locale")])
         return t
 
+    def _phrases(self, name: str, lang: str) -> list:
+        """The phrases of ``name``.voc – and for a choice also the way the
+        teacher says it, so a child who repeats it word for word is heard."""
+        phrases = list(self.voc_list(name, lang) or [])
+        if name.startswith("opt_"):
+            path = join(self.res_dir, "locale", lang, f"{name}.dialog")
+            if isfile(path):
+                with open(path, encoding="utf-8") as f:
+                    phrases += [line.strip() for line in f if line.strip()]
+        return phrases
+
     def _said(self, utterance: str, name: str, lang: str) -> int:
-        """How long the longest phrase of ``name``.voc in ``utterance`` is (0: none)."""
+        """How long the longest phrase of ``name`` in ``utterance`` is (0: none)."""
         words = re.sub(r"[^\w\s]", " ", (utterance or "").lower()).split()
         text = f" {' '.join(words)} "
         best = 0
-        for phrase in self.voc_list(name, lang) or []:
+        for phrase in self._phrases(name, lang):
             phrase = " ".join(re.sub(r"[^\w\s]", " ", phrase.lower()).split())
             if phrase and f" {phrase} " in text:
                 best = max(best, len(phrase))

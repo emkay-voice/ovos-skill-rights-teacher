@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre dos dereitos da infancia",
+ "description": "Os dereitos da infancia, contados para nenos e nenas, en catro niveis – desde «O meu corpo é meu» ata a Convención sobre os Dereitos do Neno e a infancia no mundo, e un nivel para persoas adultas. Os textos aínda non os revisaron profesionais.",
+ "examples": [
+  "Fálame dos meus dereitos",
+  "Fálame dos segredos",
+  "Fálame do acoso",
+  "Fálame da Convención sobre os Dereitos do Neno",
+  "Que fago se un neno me conta algo"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

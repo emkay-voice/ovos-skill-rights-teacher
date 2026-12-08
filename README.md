@@ -4,8 +4,10 @@
 > It may change a lot, or be dropped. Not in the Emkay store yet.
 
 > **Not reviewed** – none of the texts have been read through by people who
-> work with children yet. Until they have, this teacher is for trying out
-> only, and it doesn't go in the Emkay store. See [Review](#review).
+> work with children yet, and twelve of the fourteen languages are machine
+> translated. Until they have been, this teacher is for trying out only, and
+> it doesn't go in the Emkay store. See [Review](#review) and
+> [Languages](#languages).
 
 Children's rights, told to children, by voice – in four levels, from the
 plan in the Emkay project:
@@ -145,8 +147,28 @@ prints a whole talk as it is said, for reading it through.
 
 ## Languages
 
-Danish and English first; the rest come once the texts are reviewed, through
-OVOS Localize like every other skill.
+All 14 of Emkay's languages: Danish, English, Catalan, German, Spanish,
+Basque, French, Galician, Italian, Norwegian, Dutch, Portuguese (Brazil and
+Portugal) and Swedish.
+
+Danish and English are written by hand. The other twelve are **machine
+translated from English and not reviewed** – they need a native speaker who
+works with children just as much as the Danish and English do, and probably
+more. They are kept in one file per language in
+[tools/translations/](tools/translations/), so a reviewer can read and correct
+a whole language in one place; `python tools/translations.py` writes them to
+`locale/`, checks that every language has every text with the same fields, and
+marks them as not reviewed in review.json. Corrections can also come through
+OVOS Localize later, like every other skill.
+
+The same rules hold in every language, and the tests check them: the safe
+grown-up is always "a grown-up you feel safe with", and mum or dad only come
+"if you feel safe with them"; every choice in every story can be said back and
+is heard; and every text is in review.json. The country facts on level 3 and
+4 are only there for Denmark, the UK and the US so far – elsewhere the teacher
+says a grown-up you feel safe with can help find out.
+
+Review of all of it: [#1](https://github.com/emkay-voice/ovos-skill-rights-teacher/issues/1).
 
 ## Category
 **Education**

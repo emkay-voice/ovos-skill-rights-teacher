@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Haurren eskubideen irakaslea",
+ "description": "Haurren eskubideak, haurrei kontatuta, lau mailatan – «Nire gorputza nirea da»-tik Haurren Eskubideei buruzko Konbentziora eta munduko haurretara, eta maila bat helduentzat. Testuak oraindik ez dituzte profesionalek berrikusi.",
+ "examples": [
+  "Hitz egin nire eskubideei buruz",
+  "Hitz egin sekretuei buruz",
+  "Hitz egin jazarpenari buruz",
+  "Hitz egin Haurren Eskubideei buruzko Konbentzioaz",
+  "Zer egin haur batek zerbait kontatzen badit"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}
