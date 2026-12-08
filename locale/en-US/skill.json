@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Rights teacher",
+ "description": "Children's rights, told to children: my body is mine, good and bad secrets, and grown-ups you feel safe with. The texts have not been reviewed by professionals yet.",
+ "examples": [
+  "Teach me about my rights",
+  "Tell me about secrets",
+  "Teach me about my body is mine",
+  "Let's talk about safe grown-ups",
+  "It's Sofie's turn"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

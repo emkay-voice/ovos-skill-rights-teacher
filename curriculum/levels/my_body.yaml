@@ -1,0 +1,4 @@
+# Level 1, "my body is mine" (about 4–8 years): every situation in one level
+- id: level_1
+  grade: p4
+  params: {situations: [hug_no, tickle_stop, private_parts]}

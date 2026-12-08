@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-rights-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-rights-teacher",
+ "package_name": "ovos-skill-rights-teacher",
+ "pip_spec": "ovos-skill-rights-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Rettighedslærer",
+ "description": "Børns rettigheder fortalt til børn: min krop er min, gode og dårlige hemmeligheder og voksne, du er tryg ved. Teksterne er ikke gennemset af fagfolk endnu.",
+ "examples": [
+  "Lær mig om mine rettigheder",
+  "Fortæl mig om hemmeligheder",
+  "Lær mig om min krop er min",
+  "Lad os tale om trygge voksne",
+  "Det er Sofies tur"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "childrens-rights"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png"
+}

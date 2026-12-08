@@ -1,0 +1,26 @@
+{
+ "controlpanel": 1,
+ "id": "rights-teacher",
+ "title": "rights.title",
+ "group": "everyday",
+ "order": 64,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.rights.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "rights.intro"
+  },
+  {
+   "type": "text",
+   "text": "rights.not_reviewed"
+  },
+  {
+   "type": "text",
+   "text": "rights.help"
+  },
+  {
+   "type": "teacher-core"
+  }
+ ]
+}

@@ -1,0 +1,1057 @@
+{
+ "_about": "Every text the rights teacher says or shows, and whether people who work with children have reviewed it. A text is reviewed when it has a reviewer and a date. The skill goes in the Emkay store only when every text in every language is reviewed (tests/test_review.py).",
+ "da-DK": {
+  "answer_is.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_again.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_other.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_safe.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_unsure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_my_body_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_safe_grownups_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_secrets_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo_one_topic.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "explain.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "first.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_always.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_emergency.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_free.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_free_anonymous.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_line.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_no_line.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_my_body.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_safe_grownups.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_secrets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "next_story.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_bad.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_bad.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_give_up.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_give_up.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_good.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_good.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_keep_it.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_keep_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_must_hug.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_must_hug.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_go_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_go_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_not_your_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_not_your_fault.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_own_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_own_fault.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_play_along.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_play_along.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_nothing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_nothing.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_another.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_another.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_together.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_together.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "pause_safe_grownups.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "pause_thanks.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_talked.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_friend_scared.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_my_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_never_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_private_parts.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_surprise_gift.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_surprise_party.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_tickle_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_touch_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "safe_grownup.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "second.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_friend_scared.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_my_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_never_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_private_parts.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_surprise_gift.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_surprise_party.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_tickle_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_touch_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "subject.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_safe_grownups_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_safe_grownups_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_safe_grownups_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_start.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_body.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_body.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_safe_grownups.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_safe_grownups.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_secrets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_secrets.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "skill.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "controlpanel.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  }
+ },
+ "en-US": {
+  "answer_is.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_again.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_other.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_safe.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_unsure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_my_body_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_safe_grownups_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_secrets_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo_one_topic.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "explain.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "first.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_always.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_emergency.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_free.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_free_anonymous.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_line.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "help_no_line.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_my_body.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_safe_grownups.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_secrets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "next_story.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_bad.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_bad.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_give_up.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_give_up.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_good.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_good.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_keep_it.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_keep_it.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_must_hug.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_must_hug.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_go_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_go_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_not_your_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_not_your_fault.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_own_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_own_fault.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_play_along.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_play_along.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_nothing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_nothing.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_another.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_another.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_together.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_tell_together.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "pause_safe_grownups.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "pause_thanks.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_talked.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_friend_scared.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_my_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_never_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_private_parts.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_surprise_gift.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_surprise_party.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_tickle_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_touch_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "safe_grownup.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "second.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_friend_scared.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_hug_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_my_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_never_tell.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_not_listening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_private_parts.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_scared_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_surprise_gift.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_surprise_party.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_tickle_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_touch_secret.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "stories_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "subject.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_bye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_my_body_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_safe_grownups_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_safe_grownups_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_safe_grownups_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_secrets_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_start.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_body.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_my_body.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_safe_grownups.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_safe_grownups.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_secrets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_secrets.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "skill.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "controlpanel.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  }
+ }
+}
