@@ -254,3 +254,27 @@ def test_every_country_fact_has_its_texts_and_a_source():
                 assert re.fullmatch(r"\d{4}-\d\d-\d\d", str(item["checked"])), (country, topic)
                 for lang_ in LANGS:
                     assert os.path.isfile(join(LOCALE, lang_, item["say"] + ".dialog")), (lang_, item["say"])
+
+
+# ---- answers in the pipeline, and the screen --------------------------------------------
+
+def test_questions_to_the_assistant_get_a_short_answer_and_an_offer(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    qa = skill.answer_question("hvad er børnekonventionen egentlig")
+    assert qa["engine"] == "convention_works" and "1989" in qa["answer"] and qa["offer"] == "qa_offer_talk"
+    assert skill.answer_question("må min lærer tage min telefon")["engine"] == "adults_may"
+    assert skill.answer_question("hvad er klokken") is None
+    lang(monkeypatch, "en-US")
+    assert skill.answer_question("what is bullying")["engine"] == "bullying"
+
+
+def test_the_screen_shows_the_hand_and_the_number(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    boards = []
+    skill.show_board = lambda b: boards.append(b)
+    _talk(skill, "trygge voksne", ["jeg hedder Ida", "jeg er seks år", "klar"] + ["den første"] * 3)
+    kinds = [(b.get("drawing") or {}).get("kind") for b in boards if b]
+    assert "hand" in kinds and "number" in kinds
+    number = next(b for b in boards if (b.get("drawing") or {}).get("kind") == "number")
+    picture = skill.draw_board(number)
+    assert "116 111" in picture and "BørneTelefonen" in picture

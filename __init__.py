@@ -37,7 +37,7 @@ from ovos_teacher_core.speech import AnswerReader, Renderer
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import where
+from . import board, where
 from .engines import ADULT_TOPICS, CHILD_TOPICS, LEVEL, all_engines, level_for
 from .talk import Talk
 
@@ -111,6 +111,10 @@ class RightsTeacherSkill(TeacherSkill):
             return str(value)           # written as the helpline writes it: 116 111
         return None
 
+    def draw_board(self, b):
+        # the hand of five safe grown-ups, and the helpline's number big (board.py)
+        return board.svg(b)
+
     def _teacher(self, lang=None):
         t = super()._teacher(lang)
         lang = lang or self.lang
@@ -167,6 +171,10 @@ class RightsTeacherSkill(TeacherSkill):
         if topic and not eid:
             self._say("topic_unknown", {"topics": self._topics()})
             return
+        self.start_talk(eid)
+
+    def start_talk(self, eid=None):
+        """A talk about ``eid`` – or, for a child, the next topic of their level."""
         country = self.country()
         if eid in ADULT_TOPICS:
             # for grown-ups: nobody is asked their name, nothing is kept
@@ -229,3 +237,32 @@ class RightsTeacherSkill(TeacherSkill):
                                      for ln in learners], r)
         file = "-".join(x for x in (r.line("subject"), learners[0]["name"] if name and learners else "") if x)
         self.bus.emit(message.response({"pdf": base64.b64encode(data).decode("ascii"), "file": file or "report"}))
+
+    # ---- questions asked of the whole assistant (OVOS common query) -----------------
+    #: question -> the topic offered afterwards. "Hvad er Børnekonventionen?",
+    #: "må min lærer tage min telefon?" – a short answer that says where it holds,
+    #: then "shall we talk about it?". Anything that sounds like a child who
+    #: isn't safe is teacher-core's safety layer's, before any of this.
+    QUESTIONS = {"what_are_rights": "my_rights", "what_is_convention": "convention_works",
+                 "teacher_phone": "adults_may", "adults_hit": "adults_may",
+                 "what_is_bullying": "bullying", "bad_secret": "secrets"}
+
+    def answer_question(self, utterance):
+        if not self.settings.get("answer_questions", True):
+            return None
+        best, size = None, 0
+        for qid in self.QUESTIONS:
+            n = self._said(utterance, f"qa_{qid}", self.lang)
+            if n > size:
+                best, size = qid, n
+        if not best:
+            return None
+        r = self._teacher().renderer
+        eid = self.QUESTIONS[best]
+        return {"answer": r.line(f"qa_{best}"), "conf": 0.85, "offer": "qa_offer_talk",
+                "offer_data": {"topic": r.line(f"topic_{eid}")}, "engine": eid}
+
+    def after_answer(self, data):
+        """Yes to "shall we talk about it?": a talk about that topic."""
+        if data.get("engine") in self.engines:
+            self.start_talk(data["engine"])

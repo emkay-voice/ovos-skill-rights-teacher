@@ -78,7 +78,9 @@ class Talk(Session):
         if self.r.has(f"pause_{eid}"):
             # a moment to think (the hand with five grown-ups): whatever is
             # said back – "ready", names – is fine, and kept nowhere
+            self.board.clear(self._topic(), {"kind": "hand"})
             yield from self.ask(self.r.pair(f"pause_{eid}"))
+            self.board.clear(self._topic())
             self.say("pause_thanks")
         own = f"stories_intro_{eid}"           # "say whether it's true or false" …
         self.say(own if self.r.has(own) else "stories_intro" if self.learner else "stories_intro_adult")
@@ -119,6 +121,8 @@ class Talk(Session):
         if "helpline" not in h:
             self.say("help_no_line")
         else:
+            # the helpline's name, and its number big on the screen
+            self.board.clear(self._topic(), {"kind": "number", "name": h["helpline"], "number": h["helpline_number"]})
             self.say("help_line", h)
             if h.get("always_open"):
                 self.say("help_always")
@@ -127,6 +131,8 @@ class Talk(Session):
 
     def say_grown_up_help(self):
         g = self.grown_ups or {}
+        if g.get("advice_number"):
+            self.board.clear(self._topic(), {"kind": "number", "name": g["advice_line"], "number": g["advice_number"]})
         self.say(g["say"], g) if g.get("say") else self.say("grownups_unknown")
         if g.get("emergency_number"):
             self.say("grownups_emergency", g)

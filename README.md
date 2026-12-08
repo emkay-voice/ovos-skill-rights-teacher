@@ -95,6 +95,24 @@ the shared library behind Emkay's teachers. Working name: *Rights Teacher*.
   which nobody chose – gets no helpline: a grown-up the child feels safe with,
   and the emergency number 112.
 
+## Questions to the assistant
+
+"Hvad er Børnekonventionen?", "må min lærer tage min telefon?", "må voksne
+slå børn?", "what is bullying?", "what is a bad secret?" – asked of the whole
+assistant, the teacher answers through OVOS' common query: a short answer
+that says where it holds, then "shall we talk about it?" and, on a yes, a talk
+about that topic. Anything that sounds like a child who isn't safe goes to
+teacher-core's safety layer first. Parents can switch the answers off
+("Answer questions").
+
+## The screen
+
+What is said is written on the screen as it is said (teacher-core's board).
+While a child thinks of five grown-ups they feel safe with, the screen shows
+the open hand with a coloured fingertip for each; when the helpline is said,
+its name and number stand big. A picture of the body with its proper names
+is left for when the texts have been reviewed.
+
 ## Facts and sources
 
 Everything the teacher states as a fact – the Convention, the numbers about
