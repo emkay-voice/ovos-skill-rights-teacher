@@ -10,7 +10,7 @@ from ovos_bus_client.message import Message
 from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_engine, check_locale
 from ovos_utils.fakebus import FakeBus
 
-from ovos_skill_rights_teacher import RightsTeacherSkill, helplines, safety
+from ovos_skill_rights_teacher import RightsTeacherSkill, where
 from ovos_skill_rights_teacher.engines import SITUATIONS, all_engines
 
 ROOT = dirname(dirname(__file__))
@@ -82,31 +82,21 @@ def test_every_text_is_marked_in_review_json():
                 assert state["by"] and state["date"], f"{lang}/{name}: reviewed by whom, when?"
 
 
-# ---- helplines -------------------------------------------------------------------
+# ---- where help is ----------------------------------------------------------------
 
-def test_every_number_has_a_source_and_a_date():
-    for country, entry in helplines.TABLE.items():
-        assert re.fullmatch(r"[a-z]{2}", country)
-        for kind in ("helpline", "emergency"):
-            item = entry[kind]
-            assert item["number"] and item["source"].startswith("https://"), (country, kind)
-            assert re.fullmatch(r"\d{4}-\d\d-\d\d", str(item["checked"])), (country, kind)
-
-
-def _config(country, city="København", state="84"):
-    return {"location": {"city": {"name": city, "state": {"code": state, "country": {"code": country}}}}}
+def _location(country, city="København", state="84"):
+    return {"city": {"name": city, "state": {"code": state, "country": {"code": country}}}}
 
 
 def test_the_country_comes_from_the_location():
-    assert helplines.country_from_config(_config("DK")) == "dk"
-    assert helplines.country_from_config({}) == ""
+    assert where.country(_location("DK")) == "DK"
+    assert where.country({}) is None
     # OpenVoiceOS' default location, never set by anyone: unknown, not American
-    assert helplines.country_from_config(_config("US", "Lawrence", "KS")) == ""
-    h = helplines.help_data("dk")
+    assert where.country(_location("US", "Lawrence", "KS")) is None
+    h = where.help_data("DK")
     assert h["helpline"] == "BørneTelefonen" and h["helpline_number"] == "116 111"
     assert h["emergency_number"] == "112" and h["always_open"]
-    assert helplines.help_data("xx") is None
-    assert helplines.spoken_number("116 111") == "1 1 6 1 1 1"
+    assert where.help_data(None) == {"emergency_number": "112"}
 
 
 # ---- the skill on a fake bus -------------------------------------------------------
@@ -127,14 +117,14 @@ def skill(tmp_path):
     s.get_response = get_response
     s.wait_for_answer = lambda: s.answers.pop(0) if s.answers else None
     s.gui = None
-    s.where = "dk"
-    s.country = lambda: s.where
     yield s
     s.shutdown()
 
 
-def lang(monkeypatch, value):
+def lang(monkeypatch, value, country="DK"):
     monkeypatch.setattr(RightsTeacherSkill, "lang", property(lambda self: value))
+    monkeypatch.setattr(RightsTeacherSkill, "location",
+                        property(lambda self: _location(country) if country else {}))
 
 
 def _talk(skill, topic, answers):
@@ -147,7 +137,7 @@ def test_a_danish_talk_about_secrets(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     text = _talk(skill, "hemmeligheder", ["jeg hedder Sofie", "jeg er seks år"] + ["en god"] * 5)
     assert "Sofie" in text and "gode hemmeligheder og dårlige hemmeligheder" in text
-    assert "BørneTelefonen" in text and "1 1 6 1 1 1" in text and "1 1 2" in text
+    assert "BørneTelefonen" in text and "1 1 6, 1 1 1" in text and "1 1 2" in text
     assert "hvis du er tryg ved dem" in text
     assert "forkert" not in text.lower()          # nobody is wrong
 
@@ -190,14 +180,13 @@ def test_no_is_a_choice_in_a_story(skill, monkeypatch):
 
 
 def test_without_a_known_country_no_helpline_is_named(skill, monkeypatch):
-    lang(monkeypatch, "en-US")
-    skill.where = ""
+    lang(monkeypatch, "en-US", country=None)
     skill.answers = ["my name is Sam", "i am seven years old", "ready"] + ["the first one"] * 3
     skill.handle_lesson(Message("x", {"utterance": "teach me about safe grown-ups", "topic": "safe grown-ups"}))
     text = " ".join(t for t in skill.said if t)
     assert "if you feel safe with them" in text
     assert "Childline" not in text and "Childhelp" not in text
-    assert "Keep going until someone listens" in text
+    assert "Keep going until someone listens" in text and "call 1 1 2" in text
 
 
 def test_the_next_topic_is_one_not_talked_about(skill, monkeypatch):
@@ -208,11 +197,16 @@ def test_the_next_topic_is_one_not_talked_about(skill, monkeypatch):
     assert skill.choose(learner)[0] == "secrets"
 
 
-@pytest.mark.skipif(not safety.available(), reason="teacher-core's safety layer (#20) isn't released yet")
-def test_something_serious_goes_to_the_safety_layer(skill, monkeypatch):
+def test_something_serious_goes_to_the_safety_layer(skill, monkeypatch, tmp_path):
+    """In a story, and in the moment to think of five grown-ups: teacher-core
+    takes over, the talk stops – not counted, no goodbye – and nothing is kept."""
     lang(monkeypatch, "da-DK")
-    text = _talk(skill, "hemmeligheder", ["jeg hedder Ida", "jeg er syv år", "min onkel slår mig"])
-    assert "116 111" in text or "1 1 6 1 1 1" in text
-    learner = skill.progress.learner()
-    assert not learner.get("teachers", {}).get("rights")
-    assert "onkel" not in json.dumps(skill.progress.data)
+    for topic, answers in (("hemmeligheder", ["jeg hedder Ida", "jeg er syv år", "min onkel slår mig"]),
+                           ("trygge voksne", ["jeg er bange for at tage hjem"])):     # Ida is known now
+        skill.said = []
+        text = _talk(skill, topic, answers)
+        assert "1 1 6, 1 1 1" in text and "Tak for snakken" not in text and "Tak, fordi du lyttede" not in text
+        assert not skill.progress.learner().get("teachers", {}).get("rights")
+        with open(tmp_path / "learners.json", encoding="utf-8") as f:
+            raw = f.read()
+        assert "onkel" not in raw and "bange" not in raw

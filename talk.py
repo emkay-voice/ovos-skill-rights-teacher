@@ -17,7 +17,9 @@ That is the only thing kept (``covered``). "Stop", "say it again" and "I
 don't know" work as in every teacher.
 
 The talk never asks about the child's own life. If a child says something
-serious anyway, teacher-core's safety layer takes over (teacher-core #20).
+serious anyway, teacher-core's safety layer takes over: every answer goes
+through ``ask``, which listens for it, and the talk stops there – not
+counted, no goodbye, nothing kept.
 """
 from typing import Callable, Optional
 
@@ -61,9 +63,9 @@ class Talk(Session):
         self.say("talk_start", {"topic": self._topic(), "name": self.learner["name"]})
         self._numbered(f"talk_{eid}")
         if self.r.has(f"pause_{eid}"):
-            # a moment to think (the hand with five grown-ups)
-            if (yield from self.pause(self.r.pair(f"pause_{eid}"))) == "stop":
-                return
+            # a moment to think (the hand with five grown-ups): whatever is
+            # said back – "ready", names – is fine, and kept nowhere
+            yield from self.ask(self.r.pair(f"pause_{eid}"))
             self.say("pause_thanks")
         self.say("stories_intro")
         for n, p in enumerate(self._situations()):
@@ -75,14 +77,6 @@ class Talk(Session):
             self.say("safe_grownup")
             self.say_help()
         self.finished_talk = True
-
-    def pause(self, line):
-        """Say ``line`` and wait for the child to be ready. Whatever is said
-        back – "ready", names, or nothing at all – is not listened to and kept
-        nowhere; only "stop" ends the talk."""
-        self._emit(line)
-        heard = yield
-        return "stop" if heard and self.t.reader.command(heard) == "stop" else None
 
     def story(self, p):
         """One small story: the child chooses, the teacher explains."""
@@ -105,18 +99,14 @@ class Talk(Session):
         self.steps(p)
 
     def say_help(self):
-        h = self.help
-        if not h or "helpline" not in h:
+        h = self.help or {}
+        if "helpline" not in h:
             self.say("help_no_line")
         else:
             self.say("help_line", h)
             if h.get("always_open"):
                 self.say("help_always")
-            if h.get("free") and h.get("anonymous"):
-                self.say("help_free_anonymous")
-            elif h.get("free"):
-                self.say("help_free")
-        if h and h.get("emergency_number"):
+        if h.get("emergency_number"):
             self.say("help_emergency", h)
 
     def _finish(self, stopped=False):

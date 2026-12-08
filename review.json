@@ -76,16 +76,6 @@
    "by": null,
    "date": null
   },
-  "help_free.dialog": {
-   "reviewed": false,
-   "by": null,
-   "date": null
-  },
-  "help_free_anonymous.dialog": {
-   "reviewed": false,
-   "by": null,
-   "date": null
-  },
   "help_line.dialog": {
    "reviewed": false,
    "by": null,
@@ -599,16 +589,6 @@
    "date": null
   },
   "help_emergency.dialog": {
-   "reviewed": false,
-   "by": null,
-   "date": null
-  },
-  "help_free.dialog": {
-   "reviewed": false,
-   "by": null,
-   "date": null
-  },
-  "help_free_anonymous.dialog": {
    "reviewed": false,
    "by": null,
    "date": null

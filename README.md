@@ -60,21 +60,22 @@ the shared library behind Emkay's teachers. Working name: *Rights Teacher*.
   and the staff room. A talk stopped half way isn't counted. teacher-core's
   lesson isn't used, because it keeps answers to move the child up and down.
 - **Help is the country's.** The helpline and emergency number come from the
-  location in `mycroft.conf`, never from the language. They are in
-  [helplines.yaml](helplines.yaml), each with its source and the date it was
-  checked. A country that isn't there – or OpenVoiceOS' default location,
-  Lawrence in Kansas, which nobody chose – gets no helpline, only a grown-up
-  the child feels safe with.
+  location in `mycroft.conf`, never from the language, and from
+  teacher-core's table (`helplines.json`, each line with its source and the
+  date it was checked) – the same numbers the safety layer gives. A country
+  that isn't there – or OpenVoiceOS' default location, Lawrence in Kansas,
+  which nobody chose – gets no helpline: a grown-up the child feels safe with,
+  and the emergency number 112.
 
 ## When a child tells something serious
 
 The talks never ask about the child's own life. If a child tells something
-serious anyway – in this teacher or any other – teacher-core's shared safety
-layer takes over ([teacher-core #20](https://github.com/emkay-voice/ovos-teacher-core/issues/20)):
+serious anyway – in a story, or in the moment to think of five grown-ups –
+teacher-core's shared safety layer takes over ([docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md)):
 calm and kind, no questions about it, no promise to keep it secret, a grown-up
-the child feels safe with, the helpline, and the emergency number if there is
-danger now. Nothing about it is kept. Until that layer is released, this
-teacher is for trying out only (it says so in the log).
+the child feels safe with, the helpline, and the emergency number. The talk
+stops there: it isn't counted, there is no goodbye, and nothing about it is
+kept. A test checks it in both languages.
 
 ## Review
 
@@ -85,7 +86,7 @@ job – so the skill reaches neither PyPI nor the Emkay store before that. I'd
 like to ask an organisation that works with children, such as Børns Vilkår or
 Red Barnet, to read them through.
 
-`python tools/transcript.py da-DK hemmeligheder dk "Sofie" "6 år" "en god" …`
+`python tools/transcript.py da-DK hemmeligheder DK "Sofie" "6 år" "en god" …`
 prints a whole talk as it is said, for reading it through.
 
 ## Languages

@@ -17,10 +17,11 @@ Three rules hold everywhere:
 * **Only which topics were talked about is kept** – never an answer, a
   choice, or how many were "right". It is what a parent sees.
 * **Help is the country's.** The helpline and emergency number come from
-  the location in mycroft.conf (helplines.yaml, each with source and date).
+  the location in mycroft.conf, and from teacher-core's table – the same the
+  safety layer uses (where.py).
 
-When a child tells something serious, teacher-core's safety layer takes over
-(teacher-core #20). Every text here is marked as not yet reviewed by people
+When a child tells something serious, teacher-core's safety layer takes over:
+every question in a talk goes through it. Every text here is marked as not yet reviewed by people
 who work with children (review.json), and the skill doesn't go in the Emkay
 store before they have been.
 """
@@ -30,12 +31,13 @@ from os.path import dirname, join
 
 from ovos_teacher_core import report
 from ovos_teacher_core.engine import CHOICE
+from ovos_teacher_core.safety import said_number
 from ovos_teacher_core.skill import TeacherSkill, default_parse
 from ovos_teacher_core.speech import AnswerReader, Renderer
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import helplines, safety
+from . import where
 from .engines import TOPICS, all_engines
 from .talk import Talk
 
@@ -44,9 +46,15 @@ FIRST, SECOND = "first", "second"
 
 class RightsReader(AnswerReader):
     """In a story the child's own words come first: "nej" is a choice here
-    ("say no"), not a no to a question – only "stop" is a command before it."""
+    ("say no"), not a no to a question – only "stop" is a command before it.
+    Asked with no story (the moment to think of five grown-ups), whatever is
+    said back is fine, and goes nowhere."""
 
     def read(self, utterance, problem=None):
+        if problem is None:
+            if self.command(utterance) == "stop":
+                return "command", "stop"
+            return "answer", None
         if problem is not None and problem.kind == CHOICE:
             if self.command(utterance) == "stop":
                 return "command", "stop"
@@ -71,21 +79,16 @@ class RightsTeacherSkill(TeacherSkill):
     def curriculum_dir(self):
         return join(dirname(__file__), "curriculum")
 
-    def initialize(self):
-        super().initialize()
-        if not safety.available():
-            self.log.warning(f"{self.skill_id}: teacher-core's safety layer (teacher-core #20) is not "
-                             "installed – this teacher is for trying out only")
-
     def make_engines(self):
         return all_engines()
 
     # ---- where the assistant is ---------------------------------------------
-    def country(self) -> str:
+    def country(self):
+        """"DK" from mycroft.conf's location, or None (where.py)."""
         try:
-            return helplines.country_from_config(self.config_core)
-        except Exception:
-            return ""
+            return where.country(self.location)
+        except Exception:  # noqa: BLE001 – no location: no helpline, the default emergency number
+            return None
 
     # ---- how values are said, written and heard -------------------------------
     def _words(self, lang) -> Renderer:
@@ -100,7 +103,7 @@ class RightsTeacherSkill(TeacherSkill):
             words = self._words(lang)
             return words.line("opt_" + value) if words.has("opt_" + value) else None
         if field in ("helpline_number", "emergency_number"):
-            return helplines.spoken_number(str(value))
+            return said_number(str(value))
         return None
 
     def write_value(self, value, field, lang):
@@ -166,7 +169,7 @@ class RightsTeacherSkill(TeacherSkill):
             self._say("topic_unknown", {"topics": self._topics()})
             return
         eid = eid or self.choose(learner)[0]
-        self.run(Talk(self._teacher(), learner, eid, helplines.help_data(self.country()), self.covered))
+        self.run(Talk(self._teacher(), learner, eid, where.help_data(self.country()), self.covered))
 
     def handle_lesson(self, message):
         self._talk(message)

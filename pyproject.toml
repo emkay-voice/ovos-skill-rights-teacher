@@ -22,9 +22,8 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-teacher-core[skill]>=0.1.0a29",
+    "ovos-teacher-core[skill]>=0.1.0a30",
     "ovos-workshop>=0.0.15,<10.0.0",
-    "PyYAML",
 ]
 
 [project.optional-dependencies]
@@ -47,4 +46,4 @@ ovos_skill_rights_teacher = ""
 "ovos_skill_rights_teacher.engines" = "engines"
 
 [tool.setuptools.package-data]
-ovos_skill_rights_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "helplines.yaml", "*.json", "*.png", "*.svg"]
+ovos_skill_rights_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "*.json", "*.png", "*.svg"]
