@@ -163,7 +163,7 @@ def test_only_the_topic_is_kept_never_the_answers(skill, monkeypatch, tmp_path):
     for said in ("første", "anden", "ved ikke", "say_no", "play_along", "tried", "right", "mistakes"):
         assert said not in json.dumps(mine), said
     section = data["learners"]["sofie"]["sections"]["rights"]
-    assert [t["title"] for t in section["topics"]] == ["min krop er min"]
+    assert [t["title"] for t in section["topics"]] == ["»min krop er min«"]
     assert "pct" not in section and "mistakes" not in section
 
 
@@ -183,6 +183,8 @@ def test_no_is_a_choice_in_a_story(skill, monkeypatch):
     s = skill.engines["secrets"].problem("never_tell")
     assert skill.parse_answer("det er ikke en god hemmelighed", s, "da-DK") == "bad"
     assert skill.parse_answer("den første", s, "da-DK") == s.choices[0]
+    f = skill.engines["safe_grownups"].problem("friend_scared")
+    assert skill.parse_answer("en anden voksen", f, "da-DK") == "tell_together"   # "anden" is not "the second"
     lang(monkeypatch, "en-US")
     assert skill.parse_answer("a bad secret", s, "en-US") == "bad"
 
