@@ -1,12 +1,10 @@
 # <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Rights teacher
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
-
-> **Not reviewed** – none of the texts have been read through by people who
-> work with children yet, and twelve of the fourteen languages are machine
-> translated. Until they have been, this teacher is for trying out only, and
-> it doesn't go in the Emkay store. See [Review](#review) and
+> **Alpha, not reviewed** – none of the texts have been read through by
+> people who work with children yet, and twelve of the fourteen languages are
+> machine translated. It is out as an alpha, marked as not reviewed here, in
+> the control panel and in the Emkay store: try it together with the child,
+> and read [the guide](docs/guide/README.md) first. See [Review](#review) and
 > [Languages](#languages).
 
 Children's rights, told to children, by voice – in four levels, from the
@@ -146,11 +144,12 @@ does. Like the texts, it isn't reviewed yet.
 ## Review
 
 Every text is in [review.json](review.json), marked as not reviewed. A text
-counts as reviewed when it has a reviewer and a date. Releases are blocked
-until every text in every language is reviewed – the workflow's `reviewed`
-job – so the skill reaches neither PyPI nor the Emkay store before that. I'd
-like to ask an organisation that works with children, such as Børns Vilkår or
-Red Barnet, to read them through.
+counts as reviewed when it has a reviewer and a date. Until every text in
+every language is reviewed, only alphas go out (v0.1.0a1, …) – the workflow's
+`reviewed` job refuses anything else – and the README, the control panel and
+the Emkay store say it isn't reviewed. I'd like to ask an organisation that
+works with children, such as Børns Vilkår or Red Barnet, to read them
+through.
 
 `python tools/transcript.py da-DK hemmeligheder DK "Sofie" "6 år" "en god" …`
 prints a whole talk as it is said, for reading it through.

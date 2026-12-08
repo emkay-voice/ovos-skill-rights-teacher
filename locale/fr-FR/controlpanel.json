@@ -23,6 +23,6 @@
  "teacher.staffroom_all": "Tous les élèves : tous les professeurs en PDF",
  "rights.title": "Professeur des droits de l'enfant",
  "rights.intro": "Les droits de l'enfant, racontés aux enfants, en quatre niveaux : 1 « Mon corps m'appartient » (env. 4–8 ans), 2 « Mes droits » (9–12), 3 « Les droits dans la société » (13–17) et 4 pour les adultes. La classe de l'enfant choisit le niveau ; dis « parle-moi de mes droits » ou nomme un sujet. Seuls les sujets dont vous avez parlé sont enregistrés – jamais les réponses de l'enfant. Le niveau 4 n'enregistre rien.",
- "rights.not_reviewed": "Les textes n'ont pas encore été relus par des professionnels. D'ici là, le Professeur des droits de l'enfant sert seulement à essayer et n'est pas dans la boutique Emkay.",
+ "rights.not_reviewed": "Les textes n'ont pas encore été relus par des professionnels, et 12 des 14 langues sont traduites automatiquement. D'ici là, le Professeur des droits de l'enfant est une version alpha : essaie-le avec l'enfant, et lis d'abord le guide.",
  "rights.help": "La ligne d'écoute et le numéro d'urgence viennent de la localisation de l'appareil. Si aucune localisation n'est définie, le professeur ne cite aucune ligne d'écoute – seulement un adulte avec qui l'enfant se sent en sécurité, et le numéro d'urgence 112."
 }

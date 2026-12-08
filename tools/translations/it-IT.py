@@ -5,7 +5,7 @@ SKILL = {"name": "Insegnante dei diritti dell'infanzia",
                       "Parlami della Convenzione sui diritti dell'infanzia", "Cosa faccio se un bambino mi racconta qualcosa"]}
 PANEL = {"rights.title": "Insegnante dei diritti dell'infanzia",
          "rights.intro": "I diritti dell'infanzia, raccontati ai bambini, in quattro livelli: 1 «Il mio corpo è mio» (circa 4–8 anni), 2 «I miei diritti» (9–12), 3 «I diritti nella società» (13–17) e 4 per gli adulti. La classe del bambino sceglie il livello; di' «parlami dei miei diritti» o nomina un argomento. Viene salvato solo di quali argomenti avete parlato – mai cosa risponde il bambino. Il livello 4 non salva niente.",
-         "rights.not_reviewed": "I testi non sono ancora stati rivisti da professionisti. Fino ad allora l'Insegnante dei diritti dell'infanzia è solo da provare e non è nel negozio di Emkay.",
+         "rights.not_reviewed": "I testi non sono ancora stati rivisti da professionisti, e 12 delle 14 lingue sono tradotte automaticamente. Fino ad allora l'Insegnante dei diritti dell'infanzia è una versione alfa: provalo insieme al bambino e leggi prima la guida.",
          "rights.help": "Il numero di ascolto e il numero di emergenza vengono dalla posizione del dispositivo. Se non è impostata una posizione, l'insegnante non nomina nessun numero di ascolto – solo un adulto con cui il bambino si sente al sicuro, e il numero di emergenza 112."}
 SAFE = "un adulto con cui ti senti al sicuro"
 T = {

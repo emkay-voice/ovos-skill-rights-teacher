@@ -18,11 +18,12 @@ about it is kept – not in the teacher, and not in the progress parents see.
 ## Review
 
 The texts talk with children about their bodies, secrets, safety and their
-rights, so none of it should reach children before people who work with
-children have read it through. Every text is in `review.json`, marked as not
-reviewed, and the release workflow refuses to publish until every text in
-every language has a reviewer and a date. Until then the teacher is a
-concept: not on PyPI and not in the Emkay store.
+rights, so they should be read through by people who work with children.
+Every text is in `review.json`, marked as not reviewed, and until every text
+in every language has a reviewer and a date, the release workflow lets only
+alphas out. The alpha is marked as not reviewed in the README, in the control
+panel and in the Emkay store – so please try it together with the child, and
+listen along.
 
 What needs a review, and how far it is, is in
 [issue #1](https://github.com/emkay-voice/ovos-skill-rights-teacher/issues/1).

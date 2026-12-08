@@ -5,7 +5,7 @@ SKILL = {"name": "Professor dos direitos da criança",
                       "Fala-me da Convenção sobre os Direitos da Criança", "O que faço se uma criança me contar alguma coisa"]}
 PANEL = {"rights.title": "Professor dos direitos da criança",
          "rights.intro": "Os direitos da criança, contados às crianças, em quatro níveis: 1 «O meu corpo é meu» (cerca de 4–8 anos), 2 «Os meus direitos» (9–12), 3 «Direitos na sociedade» (13–17) e 4 para adultos. O ano escolar da criança escolhe o nível; diz «fala-me dos meus direitos» ou diz um tema. Só fica guardado de que temas falaram – nunca o que a criança responde. O nível 4 não guarda nada.",
-         "rights.not_reviewed": "Os textos ainda não foram revistos por profissionais. Até lá, o Professor dos direitos da criança é só para experimentar e não está na loja do Emkay.",
+         "rights.not_reviewed": "Os textos ainda não foram revistos por profissionais, e 12 dos 14 idiomas são tradução automática. Até lá, o Professor dos direitos da criança é uma versão alfa: experimenta-o com a criança e lê o guia primeiro.",
          "rights.help": "A linha de apoio e o número de emergência vêm da localização do aparelho. Se não houver localização, o professor não diz nenhuma linha de apoio – só um adulto com quem a criança se sente segura, e o número de emergência 112."}
 SAFE = "um adulto com quem te sentes seguro"
 T = {

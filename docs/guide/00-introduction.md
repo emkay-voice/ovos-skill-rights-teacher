@@ -1,8 +1,9 @@
 # Introduction
 
 > **Not reviewed** – none of the texts have been read through by people who
-> work with children yet. Until they have been, the rights teacher is for
-> trying out only. See chapter 7.
+> work with children yet, and twelve of the fourteen languages are machine
+> translated. Until they have been, the rights teacher is an alpha: try it
+> together with the child. See chapter 7.
 
 Every child has rights, and nobody may hurt them. Emkay's rights teacher
 tells children so, by voice, in short and calm talks – from "your body is

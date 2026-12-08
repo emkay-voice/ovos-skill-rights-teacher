@@ -1,6 +1,6 @@
 # Emkay's rights teacher – a guide for teachers and parents
 
-> **Not reviewed** – none of the texts in the teacher, and so in this guide, have been read through by people who work with children yet, and twelve of the fourteen languages are machine translated. Until they have been, the teacher is for trying out only. See chapter 7 and [issue #1](https://github.com/emkay-voice/ovos-skill-rights-teacher/issues/1).
+> **Not reviewed** – none of the texts in the teacher, and so in this guide, have been read through by people who work with children yet, and twelve of the fourteen languages are machine translated. Until they have been, the teacher is an alpha: try it together with the child. See chapter 7 and [issue #1](https://github.com/emkay-voice/ovos-skill-rights-teacher/issues/1).
 
 **[Download the whole guide as a PDF](emkay-rights-teacher-guide.pdf)** – or read it here:
 
