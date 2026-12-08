@@ -31,7 +31,7 @@ countries:
 
   GB:
     youth_rights:
-      - say: fact_gb_criminal_age
+      - say: fact_gb_criminal_age      # Scotland 12: https://www.cypnow.co.uk/other/article/age-of-criminal-responsibility
         source: https://www.gov.uk/age-of-criminal-responsibility
         checked: 2026-12-08
       - say: fact_gb_work_age
@@ -45,8 +45,8 @@ countries:
 
   US:
     convention_works:
-      - say: fact_us_not_ratified
-        source: https://www.unicef.org/greece/en/crc
+      - say: fact_us_not_ratified      # signed, not ratified
+        source: https://www.congress.gov/crs_external_products/R/PDF/R40484/R40484.25.pdf
         checked: 2026-12-08
     youth_rights:
       - say: fact_us_work_age
@@ -68,6 +68,9 @@ general:
     checked: 2026-12-08
   reports:            # 18 independent experts; reports every five years
     source: https://www.hrw.org/news/2014/11/17/25th-anniversary-convention-rights-child
+    checked: 2026-12-08
+  heard_divorce:      # the right to be heard (article 12), in UNICEF Denmark's simple version
+    source: https://www.unicef.dk/wp-content/uploads/2024/01/boernekonventionen.pdf
     checked: 2026-12-08
   committee_12:       # the Committee: an age of criminal responsibility under 12 is "not acceptable" (2007)
     source: https://www.open.edu/openlearn/mod/oucontent/view.php?id=103878&section=2
