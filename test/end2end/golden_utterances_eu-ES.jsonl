@@ -1,0 +1,9 @@
+{"utterance": "erakutsi haurren eskubideen irakaslearen adibide guztiak", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "erakutsi haurren eskubideen irakaslearen ipuin guztiak", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "hasi haurren eskubideen demoa", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "hitz egin nire eskubideei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hitz egin haurren eskubideei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "irakatsi nire eskubideak", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "zeri buruz hitz egin dugu haurren eskubideen irakaslearekin", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "zein eskubideri buruz hitz egin dugu", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "zer ikasi dut nire eskubideei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}

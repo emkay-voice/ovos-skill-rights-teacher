@@ -1,0 +1,9 @@
+{"utterance": "visa mig alla exempel från barnrättsläraren", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "visa alla berättelser från barnrättsläraren", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "starta en barnrättsdemo", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "berätta om mina rättigheter", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "berätta om barns rättigheter", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lär mig om mina rättigheter", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "vad har vi pratat om hos barnrättsläraren", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "vilka rättigheter har vi pratat om", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "vad har jag lärt mig om mina rättigheter", "lang": "sv-SE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}

@@ -1,0 +1,9 @@
+{"utterance": "vis meg alle eksempler fra barnerettighetslæreren", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "vis alle historier fra barnerettighetslæreren", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "start en barnerettighetsdemo", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "fortell meg om rettighetene mine", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "fortell meg om barns rettigheter", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lær meg om rettighetene mine", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hva har vi snakket om hos barnerettighetslæreren", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "hvilke rettigheter har vi snakket om", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "hva har jeg lært om rettighetene mine", "lang": "nb-NO", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}

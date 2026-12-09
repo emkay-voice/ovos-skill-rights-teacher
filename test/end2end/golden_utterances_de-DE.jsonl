@@ -1,0 +1,9 @@
+{"utterance": "zeig mir alle beispiele aus kinderrechte-lehrer", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "zeig alle geschichten vom kinderrechte-lehrer", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "starte eine kinderrechte demo", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "erzähl mir von meinen rechten", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "erzähl mir von kinderrechten", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "bring mir meine rechte bei", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "worüber haben wir beim kinderrechte-lehrer gesprochen", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "über welche rechte haben wir gesprochen", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "was habe ich über meine rechte gelernt", "lang": "de-DE", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}

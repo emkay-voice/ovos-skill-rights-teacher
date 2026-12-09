@@ -1,0 +1,10 @@
+{"utterance": "montre-moi tous les exemples du professeur des droits de l'enfant", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "montre tous les histoires du professeur des droits de l'enfant", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "lance une démo des droits de l'enfant", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "Explique-moi encore les bons et les mauvais secrets", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "explain.intent", "machine_generated": true}
+{"utterance": "parle-moi de mes droits", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parle-moi des droits de l'enfant", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "apprends-moi mes droits", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "de quoi avons-nous parlé avec le professeur des droits de l'enfant", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "de quels droits avons-nous parlé", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "qu'est-ce que j'ai appris sur mes droits", "lang": "fr-FR", "skill_id": "ovos-skill-rights-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
