@@ -1,10 +1,10 @@
-# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Rights teacher
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-rights-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Rights teacher
 
 > **Alpha, not reviewed** – none of the texts have been read through by
 > people who work with children yet, and twelve of the fourteen languages are
 > machine translated. It is out as an alpha, marked as not reviewed here, in
 > the control panel and in the Emkay store: try it together with the child,
-> and read [the guide](docs/guide/README.md) first. See [Review](#review) and
+> and read [the guide](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/README.md) first. See [Review](#review) and
 > [Languages](#languages).
 
 Children's rights, told to children, by voice – in four levels, from the
@@ -117,7 +117,7 @@ is left for when the texts have been reviewed.
 
 Everything the teacher states as a fact – the Convention, the numbers about
 the world, the country rules on level 3, the grown-ups' advice lines on level
-4 – is in [facts.yaml](facts.yaml) with its source and the date it was
+4 – is in [facts.yaml](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/facts.yaml) with its source and the date it was
 checked. A test checks every country fact has its text in every language and
 a source.
 
@@ -133,17 +133,17 @@ kept. A test checks it.
 
 ## For teachers and parents
 
-[A guide for teachers and parents](docs/guide/README.md) – the four levels,
+[A guide for teachers and parents](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/README.md) – the four levels,
 how a talk goes, every topic with its stories and the teacher's answer to
 each, a whole talk as it is said, the curriculum map, the questions it
 answers, and the source of every fact – also as a
-[PDF](docs/guide/emkay-rights-teacher-guide.pdf). Most of it is made from the
+[PDF](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/emkay-rights-teacher-guide.pdf). Most of it is made from the
 teacher itself by `tools/make_guide.py`, so it says what the teacher really
 does. Like the texts, it isn't reviewed yet.
 
 ## Review
 
-Every text is in [review.json](review.json), marked as not reviewed. A text
+Every text is in [review.json](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/review.json), marked as not reviewed. A text
 counts as reviewed when it has a reviewer and a date. Until every text in
 every language is reviewed, only alphas go out (v0.1.0a1, …) – the workflow's
 `reviewed` job refuses anything else – and the README, the control panel and
@@ -164,7 +164,7 @@ Danish and English are written by hand. The other twelve are **machine
 translated from English and not reviewed** – they need a native speaker who
 works with children just as much as the Danish and English do, and probably
 more. They are kept in one file per language in
-[tools/translations/](tools/translations/), so a reviewer can read and correct
+[tools/translations/](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/tools/translations/), so a reviewer can read and correct
 a whole language in one place; `python tools/translations.py` writes them to
 `locale/`, checks that every language has every text with the same fields, and
 marks them as not reviewed in review.json. Corrections can also come through

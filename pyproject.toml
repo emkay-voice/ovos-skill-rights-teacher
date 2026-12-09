@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-rights-teacher"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "Alpha, not yet reviewed by professionals. Children's rights by voice, for children: my body is mine, good and bad secrets, grown-ups you feel safe with – calm, short talks with \"what would you do?\". Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
