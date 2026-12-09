@@ -183,7 +183,7 @@ Review of all of it: [#1](https://github.com/emkay-voice/ovos-skill-rights-teach
 **Education**
 
 ## Tags
-#education #teacher #kids #childrens-rights #body-safety
+#education #teacher #family #childrens-rights #body-safety
 
 ## License
 
