@@ -182,9 +182,9 @@ class RightsTeacherSkill(TeacherSkill):
         if topic and not eid:
             self._say("topic_unknown", {"topics": self._topics()})
             return
-        self.start_talk(eid)
+        self.talk_about(eid)
 
-    def start_talk(self, eid=None):
+    def talk_about(self, eid=None):
         """A talk about ``eid`` – or, for a child, the next topic of their level."""
         country = self.country()
         if eid in ADULT_TOPICS:
@@ -276,4 +276,4 @@ class RightsTeacherSkill(TeacherSkill):
     def after_answer(self, data):
         """Yes to "shall we talk about it?": a talk about that topic."""
         if data.get("engine") in self.engines:
-            self.start_talk(data["engine"])
+            self.talk_about(data["engine"])
